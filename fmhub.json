@@ -1,0 +1,16 @@
+{
+  "author": "WOLO LAB",
+  "description": "A jazz-chord tea house: tap ii-V-I-vi chords on the touch screen or RGB pads and a swinging house band (walking bass, ride hats, Rhodes comping) plays along behind red curtains.",
+  "features": [
+    "480x320 colour display: animated tea-house scene with red curtains, lanterns, tea steam and the current chord in big letters",
+    "Touch screen: 16 tappable chord tiles - fully playable on the VIBE Box with no pads and no keys",
+    "16 velocity-sensitive RGB pads: one jazz chord per pad, colour-coded by function (ii teal, V amber, I rose, vi violet)",
+    "Stage second screen (960x540): the tea house wide, chord tones floating on a staff, level lanterns",
+    "MIDI out: chord voicings on channel 1, walking bass on channel 2",
+    "MIDI in / keys: play a melody over the changes",
+    "Encoders + DATA wheel: filter, tempo, dotted-eighth delay, comping density, transpose, volume, swing"
+  ],
+  "license": "GPL-3.0",
+  "name": "WOLO TEA JAZZ",
+  "version": "1.0"
+}
