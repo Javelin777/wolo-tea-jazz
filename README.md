@@ -75,3 +75,19 @@ Drop the `.zip` onto VIBE FM VST, or the `.wasm` onto the
 
 GPL-3.0-only. Copyright (C) 2026 WOLO LAB. The VIBE FM SDK headers it
 builds against are Apache-2.0 (Sven Trogus / The Firmware Hub).
+
+## v1.3 - living tea house
+
+Thermal-colour living visuals: chord tones swim as koi, the bass pulses under
+the tea table, drums are fireflies, lanterns breathe, tea steam swirls - all
+driven by the actual playing. Humanised performance: bass pushes, brushes lay
+back, comping anticipates, phrases breathe.
+
+## Sample credits
+
+- Rhodes: jRhodes3d (1977 Rhodes Mark I Stage 73), sampled by Jeffrey Learman,
+  CC BY 4.0 - https://github.com/sfzinstruments/jlearman.jRhodes3d
+- Double bass pizz: VSCO-2-CE, Versilian Studios, CC0 1.0
+- Brush drums: Karoryfer Swirly Drums, CC0 1.0
+
+See SAMPLE-CREDITS.md for details.

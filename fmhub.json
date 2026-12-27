@@ -1,6 +1,6 @@
 {
   "author": "WOLO LAB",
-  "description": "A jazz-chord tea house: tap ii-V-I-vi chords on the touch screen or RGB pads and a swinging house band (walking bass, ride hats, Rhodes comping) plays along behind red curtains.",
+  "description": "A living jazz-chord tea house: tap ii-V-I-vi chords and a swinging sampled house band (real Rhodes, double bass, brush drums) plays along while thermal koi, lanterns and tea steam dance behind red curtains.",
   "features": [
     "480x320 colour display: animated tea-house scene with red curtains, lanterns, tea steam and the current chord in big letters",
     "Touch screen: 16 tappable chord tiles - fully playable on the VIBE Box with no pads and no keys",
@@ -12,5 +12,6 @@
   ],
   "license": "GPL-3.0",
   "name": "WOLO TEA JAZZ",
-  "version": "1.0"
+  "version": "1.3",
+  "video": "https://github.com/Javelin777/wolo-tea-jazz/releases/download/v1.3/wolo-tea-jazz-60s.mp4"
 }
